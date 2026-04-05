@@ -1,16 +1,52 @@
-# React + Vite
+Recipe Generator App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A simple and interactive React-based Recipe Generator that allows users to add ingredients and generate a recipe dynamically.
 
-Currently, two official plugins are available:
+Features
+ Add and remove ingredients dynamically
+ Generates a recipe based on selected ingredients (simulated API)
+ Loading state for better user experience
+ Clean UI with black, white, and green theme
+ Built using modern React (Hooks)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+ Tech Stack
+React (Vite)
+JavaScript (ES6+)
+CSS
 
-## React Compiler
+ Preview
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+<img width="500" height="1080" alt="image" src="https://github.com/user-attachments/assets/f60f8eaa-8f06-4763-886b-993a9bd99966" />
 
-## Expanding the ESLint configuration
+ Installation & Setup
+# Clone the repository
+git clone https://github.com/your-username/recipe-generator.git
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+# Navigate into the project
+cd recipe-generator
+
+# Install dependencies
+npm install
+
+# Run the app
+npm run dev
+
+ How It Works
+Enter ingredients in the input field
+Click Add Ingredient
+Once you have enough ingredients, click Generate Recipe
+The app simulates an API call and returns a formatted recipe
+ Future Improvements
+ Integrate real AI API (OpenAI / Hugging Face)
+ Save favorite recipes
+ Ingredient suggestions/autocomplete
+ Improve mobile responsiveness
+ Add animations and better UX
+ Purpose
+
+This project was built as part of learning React fundamentals, focusing on:
+
+State management (useState)
+Event handling
+Conditional rendering
+Component-based UI design
