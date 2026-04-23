@@ -1,20 +1,20 @@
-Recipe Generator App
+# Recipe Generator App
 
 A simple and interactive React-based Recipe Generator that allows users to add ingredients and generate a recipe dynamically.
 
-Features
+# Features
  Add and remove ingredients dynamically
  Generates a recipe based on selected ingredients (simulated API)
  Loading state for better user experience
  Clean UI with black, white, and green theme
  Built using modern React (Hooks)
 
- Tech Stack
+# Tech Stack
 React (Vite)
 JavaScript (ES6+)
 CSS
 
- Preview
+# Preview
 
 <img width="500" height="1080" alt="image" src="https://github.com/user-attachments/assets/f60f8eaa-8f06-4763-886b-993a9bd99966" />
 
@@ -31,7 +31,7 @@ npm install
 # Run the app
 npm run dev
 
- How It Works
+# How It Works
 Enter ingredients in the input field
 Click Add Ingredient
 Once you have enough ingredients, click Generate Recipe
